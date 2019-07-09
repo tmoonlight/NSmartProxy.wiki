@@ -5,7 +5,7 @@ sudo wget https://download.visualstudio.microsoft.com/download/pr/87521bd8-1522-
 sudo mkdir -p /usr/share/dotnet && sudo tar zxf dotnet-runtime-2.2.5-linux-arm.tar.gz -C /usr/share/dotnet
 sudo ln -s /usr/share/dotnet/dotnet /usr/bin/dotnet
 ```
-* 安装过程无报错，运行以下指令查看dotne版本号，大于2.2即可：
+* 安装过程无报错，运行以下指令查看dotnet版本号，大于2.2即可：
 ```
 sudo dotnet -version
 ```
