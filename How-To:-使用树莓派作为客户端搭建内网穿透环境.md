@@ -1,11 +1,11 @@
 #### Step1. 安装运行时
-首先去微软官方下载镜像
+* 首先去微软官方下载镜像
 ```
 sudo wget https://download.visualstudio.microsoft.com/download/pr/87521bd8-1522-4141-9532-91d580292c42/59116d9f6ebced4fdc8b76b9e3bbabbf/dotnet-runtime-2.2.5-linux-arm.tar.gz
 sudo mkdir -p /usr/share/dotnet && sudo tar zxf dotnet-runtime-2.2.5-linux-arm.tar.gz -C /usr/share/dotnet
 sudo ln -s /usr/share/dotnet/dotnet /usr/bin/dotnet
 ```
-安装过程无报错，运行以下指令查看dotne版本号，大于2.2即可
+* 安装过程无报错，运行以下指令查看dotne版本号，大于2.2即可
 ```
 sudo dotnet -version
 ```
@@ -21,9 +21,35 @@ sudo unzip nspclient_v0.9.zip
 ![0c3db4bacc40b464b240c5d0f65692a0.gif](https://github.com/tmoonlight/100lines/blob/master/2.installnspclient.gif?raw=true)
 
 #### Step3. 配置和运行程序（客户端）
-按照下图来配置客户端的映射规则
-![6ec662c0b59f3fea5d6f506bd666bdd8.gif](https://github.com/tmoonlight/100lines/blob/master/3.nspclientconfig.gif?raw=true)
+* 使用文本编辑器打开配置文件：
+```
+sudo nano appsettings.json
+```
+* 文件打开后按照如下示例来配置我们的nspclient：
+```
+{
+  "ProviderAddress": "2017studio.imwork.net", //配置服务的地址，可以是域名（eg.:domain.com）也可以是ip（eg.:211.5.5.4）
+  "ProviderWebPort": 12309,
 
+  //反向代理客户端，可以配置多个
+  "Clients": [
+    {
+      "IP": "127.0.0.1",           //反向代理机器的ip
+      "TargetServicePort": "3389"  //反向代理服务的端口
+      "ConsumerPort":"3389"          //外网访问端口，如被占用，则会从20000开始按顺序分配端口
+    },
+    {
+      "IP": "127.0.0.1",
+      "TargetServicePort": "80"
+    },
+    {
+      "IP": "127.0.0.1",
+      "TargetServicePort": "21"
+    }
+  ]
+}
+```
+* 运行，看到映射信息即告成功：
 ```
 sudo dotnet NSmartProxyClient.dll
 ```
