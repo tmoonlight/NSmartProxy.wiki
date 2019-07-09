@@ -1,11 +1,11 @@
 #### Step1. 安装运行时
-* 首先去微软官方下载镜像
+* 首先去微软官方下载镜像：
 ```
 sudo wget https://download.visualstudio.microsoft.com/download/pr/87521bd8-1522-4141-9532-91d580292c42/59116d9f6ebced4fdc8b76b9e3bbabbf/dotnet-runtime-2.2.5-linux-arm.tar.gz
 sudo mkdir -p /usr/share/dotnet && sudo tar zxf dotnet-runtime-2.2.5-linux-arm.tar.gz -C /usr/share/dotnet
 sudo ln -s /usr/share/dotnet/dotnet /usr/bin/dotnet
 ```
-* 安装过程无报错，运行以下指令查看dotne版本号，大于2.2即可
+* 安装过程无报错，运行以下指令查看dotne版本号，大于2.2即可：
 ```
 sudo dotnet -version
 ```
