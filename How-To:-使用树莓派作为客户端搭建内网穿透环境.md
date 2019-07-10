@@ -1,5 +1,5 @@
 #### Step1. 安装运行时
-* 首先去微软官方下载镜像：
+* 执行以下指令以安装.NET core 环境：
 ```
 sudo wget https://download.visualstudio.microsoft.com/download/pr/87521bd8-1522-4141-9532-91d580292c42/59116d9f6ebced4fdc8b76b9e3bbabbf/dotnet-runtime-2.2.5-linux-arm.tar.gz
 sudo mkdir -p /usr/share/dotnet && sudo tar zxf dotnet-runtime-2.2.5-linux-arm.tar.gz -C /usr/share/dotnet
