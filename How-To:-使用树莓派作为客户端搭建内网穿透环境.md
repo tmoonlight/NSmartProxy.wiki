@@ -55,5 +55,6 @@ sudo dotnet NSmartProxyClient.dll
 ```
 
 ![332e846c7ea9d33e3c34c6bb478bb214.gif](https://github.com/tmoonlight/100lines/blob/master/4.nspclientrunning.gif?raw=true)
+#### 注册为后台服务
 
  * P.S：新的版本对配置文件进行了简化，已经去除反向连接端口和配置端口的配置，只需要配置web端口即可。
