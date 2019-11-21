@@ -90,4 +90,4 @@ stdout_logfile=/var/log/nspserver2.out.log
 ```
 service supervisor restart
 ```
-在supervisor的管理后台找到NSmartProxy服务端即告成功。
+在supervisor的管理后台(http://IP:6002)找到NSmartProxy服务端即告成功。
