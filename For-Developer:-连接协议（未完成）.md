@@ -1,1 +1,1 @@
-For Developer: 连接协议
+![](https://github.com/tmoonlight/NSmartProxy/raw/master/theo.png?raw=true)
