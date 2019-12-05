@@ -5,6 +5,7 @@
 4. NSmartProxy已下载，服务端已经安装在A上
 
 二、下面进行nginx以及NSmartProxy的设置
+
 2.1、nginx设置
 ```
 server {
