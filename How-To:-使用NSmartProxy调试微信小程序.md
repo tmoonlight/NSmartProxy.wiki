@@ -1,10 +1,10 @@
-一、前置条件：
+#### 一、前置条件：
 1. 一台阿里云服务器或有外网IP的服务器A
 2. 已经备过案的域名
 3. nginx已安装在A上
 4. NSmartProxy已下载，服务端已经安装在A上
 
-二、下面进行nginx以及NSmartProxy的设置
+#### 二、nginx以及NSmartProxy的设置
 
 2.1、nginx设置
 ```
