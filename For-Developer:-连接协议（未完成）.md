@@ -1,1 +1,0 @@
-![](https://github.com/tmoonlight/NSmartProxy/raw/master/theo.png?raw=true)
