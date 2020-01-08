@@ -1,6 +1,6 @@
 **Q: 客户端(NSPClient)/服务端(NSPServer)Windows服务安装好了无法卸载，怎么办？**
 
-A: 确保service.msc处于关闭状态，删除HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services中的NSPClient服务或者NSPServer服务。
+A: 确保service.msc窗口处于关闭状态，删除HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services中的NSPClient服务或者NSPServer服务。
 
 **Q: 多个域名需要映射到同一个端口上如何解决？**
 
