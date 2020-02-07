@@ -53,6 +53,4 @@
 
      **远程桌面连接**
 
-       开启远程桌面之后，如果需要远程可以通过windows自带的远程桌面连接工具。 开始运行-输入 mstsc 或者到开始菜单---附件通信里面去打开 远程桌面工具。
-
-     ![](http://2017studio.oss-accelerate.aliyuncs.com/nsp/1.jpg)
+开启远程桌面之后，如果需要远程可以通过windows自带的远程桌面连接工具。 开始运行-输入 mstsc 或者到开始菜单---附件通信里面去打开 远程桌面工具。![](http://2017studio.oss-accelerate.aliyuncs.com/nsp/1.jpg)
