@@ -10,8 +10,8 @@
      ![无法预览](http://2017studio.oss-cn-beijing.aliyuncs.com/nsp/3.jpg?Expires=1581045736&OSSAccessKeyId=LTAI4FjiEtwv1aNa2JPNCrGS&Signature=i1AX%2FAGym%2BHH4wicQJipmNReMN0%3D)
 
 3. 
-      出现的**“系统属性**”菜单中，找到“远程‘选项卡，其中下方的“远程桌面”选项，选择其中一个（注意 远程协助和远程桌![无法预览](http://2017studio.oss-cn-beijing.aliyuncs.com/nsp/2.jpg?Expires=1581045784&OSSAccessKeyId=LTAI4FjiEtwv1aNa2JPNCrGS&Signature=9LLK5BhC3HDkGvE8ztawa8PKlZY%3D)面是不同的功能哈）
-
+      出现的**“系统属性**”菜单中，找到“远程‘选项卡，其中下方的“远程桌面”选项，选择其中一个（注意 远程协助和远程桌!面是不同的功能哈）
+[无法预览](http://2017studio.oss-cn-beijing.aliyuncs.com/nsp/2.jpg?Expires=1581045784&OSSAccessKeyId=LTAI4FjiEtwv1aNa2JPNCrGS&Signature=9LLK5BhC3HDkGvE8ztawa8PKlZY%3D)
 ​     
 
 4. 
