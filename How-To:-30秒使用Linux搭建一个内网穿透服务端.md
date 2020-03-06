@@ -14,7 +14,7 @@ wget https://github.com/tmoonlight/NSmartProxy/releases/download/v1.2_final/nsps
 ```
 unzip nspserver_scd_linux_v1.2.zip
 cd nspserver_scd_linux_v1.2
-chomod +x ./NSmartProxy.ServerHost
+chmod +x ./NSmartProxy.ServerHost
 ./NSmartProxy.ServerHost
 ```
 
