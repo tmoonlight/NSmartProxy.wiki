@@ -1,3 +1,5 @@
+**Q：linux服务器每隔二十到一个小时都会自动断开是怎么回事？**
+
 **Q: 客户端(NSPClient)/服务端(NSPServer)Windows服务安装好了无法卸载，怎么办？**
 
 A: 确保service.msc窗口处于关闭状态，删除HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services中的NSPClient服务或者NSPServer服务。
